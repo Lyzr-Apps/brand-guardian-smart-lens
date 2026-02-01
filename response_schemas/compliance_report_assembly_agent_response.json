@@ -1,0 +1,263 @@
+{
+  "agent_name": "Compliance Report Assembly Agent",
+  "agent_id": "697fd50f066158e77fde882d",
+  "agent_purpose": "assistant",
+  "description": "Assembles comprehensive compliance reports with executive summary, detailed findings, and recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "executive_summary": {
+        "compliance_score": "number",
+        "overall_status": "string",
+        "content_type": "string",
+        "key_findings": [
+          "string"
+        ],
+        "critical_issues_count": "number",
+        "recommended_action": "string"
+      },
+      "detailed_findings": {
+        "violations": [
+          {
+            "violation_id": "string",
+            "severity": "string",
+            "category": "string",
+            "issue": "string",
+            "flagged_text": "string",
+            "suggested_fix": "string",
+            "location": "string"
+          }
+        ],
+        "positive_aspects": [
+          "string"
+        ],
+        "risk_assessment": "string"
+      },
+      "recommendations": {
+        "immediate_actions": [
+          "string"
+        ],
+        "suggested_improvements": [
+          "string"
+        ],
+        "best_practices": [
+          "string"
+        ]
+      },
+      "next_steps": {
+        "for_marketing_team": [
+          "string"
+        ],
+        "for_legal_review": [
+          "string"
+        ],
+        "timeline_recommendation": "string"
+      },
+      "appendix": {
+        "rules_applied": "number",
+        "documents_referenced": [
+          "string"
+        ],
+        "analysis_metadata": {
+          "content_length": "string",
+          "channel": "string",
+          "strictness_level": "string"
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "report_version": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "executive_summary": {
+        "compliance_score": 87,
+        "overall_status": "needs_review",
+        "content_type": "Product Marketing Webpage",
+        "key_findings": [
+          "Majority of claims are substantiated but some lack citation.",
+          "Brand voice and disclaimers are generally in place.",
+          "One critical issue identified regarding a health claim without regulatory approval.",
+          "Minor language inconsistencies with brand tone.",
+          "No data privacy breaches found."
+        ],
+        "critical_issues_count": 1,
+        "recommended_action": "revise_minor"
+      },
+      "detailed_findings": {
+        "violations": [
+          {
+            "violation_id": "V001",
+            "severity": "critical",
+            "category": "Health Claims",
+            "issue": "Unsubstantiated health benefit mentioned without reference to approved sources.",
+            "flagged_text": "\"This product cures chronic fatigue instantly.\"",
+            "suggested_fix": "Remove the claim or provide proper citation from an approved health authority.",
+            "location": "Section 2, Paragraph 3"
+          },
+          {
+            "violation_id": "V002",
+            "severity": "recommended",
+            "category": "Tone and Consistency",
+            "issue": "Brand voice inconsistent; casual language deviates from official tone.",
+            "flagged_text": "\"You gotta try this out!\"",
+            "suggested_fix": "Revise to align with formal brand voice, e.g., \"We encourage you to experience the benefits.\"",
+            "location": "Section 4, Call-To-Action"
+          }
+        ],
+        "positive_aspects": [
+          "Strong compliance with data privacy statements.",
+          "Accurate representation of product features.",
+          "Disclaimers are clearly visible.",
+          "Visual assets do not mislead the consumer.",
+          "Accessibility guidelines largely followed."
+        ],
+        "risk_assessment": "Overall risk level is moderate due to an isolated critical health claim. Addressing this and minor tone inconsistencies will bring the content to full compliance."
+      },
+      "recommendations": {
+        "immediate_actions": [
+          "Remove or substantiate health claim regarding chronic fatigue.",
+          "Revise informal language to maintain brand tone."
+        ],
+        "suggested_improvements": [
+          "Add citations for all product claims wherever possible.",
+          "Reinforce brand voice guidelines among content creators."
+        ],
+        "best_practices": [
+          "Implement a pre-publish compliance checklist.",
+          "Schedule quarterly compliance training for marketing staff.",
+          "Regularly update referenced documents as new regulations emerge."
+        ]
+      },
+      "next_steps": {
+        "for_marketing_team": [
+          "Address flagged health claim and tone issues immediately.",
+          "Review and update content approval process to prevent similar issues."
+        ],
+        "for_legal_review": [
+          "Assess revised health claims for regulatory compliance.",
+          "Review compliance with updated privacy and advertising guidelines."
+        ],
+        "timeline_recommendation": "urgent"
+      },
+      "appendix": {
+        "rules_applied": 8,
+        "documents_referenced": [
+          "FDA Health Claims Guidance 2023",
+          "Brand Tone Manual v2.1",
+          "General Data Protection Regulation Summary"
+        ],
+        "analysis_metadata": {
+          "content_length": "864 words",
+          "channel": "Website",
+          "strictness_level": "standard"
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Compliance Report Assembly Agent",
+      "timestamp": "2024-06-17T17:15:23Z",
+      "report_version": "1.0"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:40.312960",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "executive_summary": {
+        "compliance_score": 87,
+        "overall_status": "needs_review",
+        "content_type": "Product Marketing Webpage",
+        "key_findings": [
+          "Majority of claims are substantiated but some lack citation.",
+          "Brand voice and disclaimers are generally in place.",
+          "One critical issue identified regarding a health claim without regulatory approval.",
+          "Minor language inconsistencies with brand tone.",
+          "No data privacy breaches found."
+        ],
+        "critical_issues_count": 1,
+        "recommended_action": "revise_minor"
+      },
+      "detailed_findings": {
+        "violations": [
+          {
+            "violation_id": "V001",
+            "severity": "critical",
+            "category": "Health Claims",
+            "issue": "Unsubstantiated health benefit mentioned without reference to approved sources.",
+            "flagged_text": "\"This product cures chronic fatigue instantly.\"",
+            "suggested_fix": "Remove the claim or provide proper citation from an approved health authority.",
+            "location": "Section 2, Paragraph 3"
+          },
+          {
+            "violation_id": "V002",
+            "severity": "recommended",
+            "category": "Tone and Consistency",
+            "issue": "Brand voice inconsistent; casual language deviates from official tone.",
+            "flagged_text": "\"You gotta try this out!\"",
+            "suggested_fix": "Revise to align with formal brand voice, e.g., \"We encourage you to experience the benefits.\"",
+            "location": "Section 4, Call-To-Action"
+          }
+        ],
+        "positive_aspects": [
+          "Strong compliance with data privacy statements.",
+          "Accurate representation of product features.",
+          "Disclaimers are clearly visible.",
+          "Visual assets do not mislead the consumer.",
+          "Accessibility guidelines largely followed."
+        ],
+        "risk_assessment": "Overall risk level is moderate due to an isolated critical health claim. Addressing this and minor tone inconsistencies will bring the content to full compliance."
+      },
+      "recommendations": {
+        "immediate_actions": [
+          "Remove or substantiate health claim regarding chronic fatigue.",
+          "Revise informal language to maintain brand tone."
+        ],
+        "suggested_improvements": [
+          "Add citations for all product claims wherever possible.",
+          "Reinforce brand voice guidelines among content creators."
+        ],
+        "best_practices": [
+          "Implement a pre-publish compliance checklist.",
+          "Schedule quarterly compliance training for marketing staff.",
+          "Regularly update referenced documents as new regulations emerge."
+        ]
+      },
+      "next_steps": {
+        "for_marketing_team": [
+          "Address flagged health claim and tone issues immediately.",
+          "Review and update content approval process to prevent similar issues."
+        ],
+        "for_legal_review": [
+          "Assess revised health claims for regulatory compliance.",
+          "Review compliance with updated privacy and advertising guidelines."
+        ],
+        "timeline_recommendation": "urgent"
+      },
+      "appendix": {
+        "rules_applied": 8,
+        "documents_referenced": [
+          "FDA Health Claims Guidance 2023",
+          "Brand Tone Manual v2.1",
+          "General Data Protection Regulation Summary"
+        ],
+        "analysis_metadata": {
+          "content_length": "864 words",
+          "channel": "Website",
+          "strictness_level": "standard"
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Compliance Report Assembly Agent",
+      "timestamp": "2024-06-17T17:15:23Z",
+      "report_version": "1.0"
+    }
+  }
+}

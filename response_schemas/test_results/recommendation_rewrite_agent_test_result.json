@@ -1,0 +1,71 @@
+{
+  "agent_name": "Recommendation & Rewrite Agent",
+  "agent_id": "697fd4eb066158e77fde882c",
+  "test_message": "Generate compliant rewrite for: 'Buy now! Limited time offer! Get 50% off today only!' - Issues: urgency tactics, discount language, superlatives. Intent: promote special pricing for LinkedIn.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:38:14.204376",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "rewrites": [
+        {
+          "violation_id": "1",
+          "original_text": "Buy now! Limited time offer! Get 50% off today only!",
+          "issue": "urgency tactics, discount language, superlatives",
+          "recommended_rewrite": "Discover special pricing available for a short period on LinkedIn.",
+          "alternative_rewrites": [
+            "Enjoy exclusive savings on LinkedIn for a limited period.",
+            "Take advantage of LinkedIn\u2019s special offer\u2014available for a limited time."
+          ],
+          "explanation": "This rewrite removes exaggerated urgency ('Buy now!'), avoids direct discount percentages, and steers clear of superlative language, while clearly communicating the existence of a time-limited, special pricing opportunity for LinkedIn.",
+          "preserves_intent": true,
+          "marketing_impact": "maintained"
+        }
+      ],
+      "general_recommendations": [
+        {
+          "category": "messaging",
+          "recommendation": "Focus on value rather than pushing urgency or deep discounts.",
+          "examples": [
+            "Highlight unique features or benefits included with the offer.",
+            "Use phrases like 'special pricing' or 'exclusive rates' instead of numerical discounts."
+          ],
+          "priority": "high"
+        },
+        {
+          "category": "compliance",
+          "recommendation": "Avoid unqualified urgency and direct discount statements.",
+          "examples": [
+            "Replace 'today only!' with 'for a limited time.'",
+            "Avoid '50% off' unless substantiated and permitted by guidelines."
+          ],
+          "priority": "high"
+        }
+      ],
+      "content_improvements": {
+        "strengths_to_keep": [
+          "Clear call to action",
+          "Highlighting of special offer",
+          "Conciseness and directness"
+        ],
+        "quick_wins": [
+          "Swap numerical discounts for 'special pricing' phrasing",
+          "Remove aggressive calls to action and urgency terms"
+        ],
+        "strategic_suggestions": [
+          "Promote unique LinkedIn features or long-term value in addition to the offer",
+          "Use customer testimonials or benefit-driven language to boost appeal"
+        ]
+      },
+      "revised_content_preview": "Discover special pricing available for a short period on LinkedIn."
+    },
+    "metadata": {
+      "agent_name": "Recommendation & Rewrite Agent",
+      "timestamp": "2024-06-13T14:19:00Z",
+      "total_suggestions": 2
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"rewrites\": [\n      {\n        \"violation_id\": \"1\",\n        \"original_text\": \"Buy now! Limited time offer! Get 50% off today only!\",\n        \"issue\": \"urgency tactics, discount language, superlatives\",\n        \"recommended_rewrite\": \"Discover special pricing available for a short period on LinkedIn.\",\n        \"alternative_rewrites\": [\n          \"Enjoy exclusive savings on LinkedIn for a limited period.\",\n          \"Take advantage of LinkedIn\u2019s special offer\u2014available for a limited time.\"\n        ],\n        \"explanation\": \"This rewrite removes exaggerated urgency ('Buy now!'), avoids direct discount percentages, and steers clear of superlative language, while clearly communicating the existence of a time-limited, special pricing opportunity for LinkedIn.\",\n        \"preserves_intent\": true,\n        \"marketing_impact\": \"maintained\"\n      }\n    ],\n    \"general_recommendations\": [\n      {\n        \"category\": \"messaging\",\n        \"recommendation\": \"Focus on value rather than pushing urgency or deep discounts.\",\n        \"examples\": [\n          \"Highlight unique features or benefits included with the offer.\",\n          \"Use phrases like 'special pricing' or 'exclusive rates' instead of numerical discounts.\"\n        ],\n        \"priority\": \"high\"\n      },\n      {\n        \"category\": \"compliance\",\n        \"recommendation\": \"Avoid unqualified urgency and direct discount statements.\",\n        \"examples\": [\n          \"Replace 'today only!' with 'for a limited time.'\",\n          \"Avoid '50% off' unless substantiated and permitted by guidelines.\"\n        ],\n        \"priority\": \"high\"\n      }\n    ],\n    \"content_improvements\": {\n      \"strengths_to_keep\": [\n        \"Clear call to action\",\n        \"Highlighting of special offer\",\n        \"Conciseness and directness\"\n      ],\n      \"quick_wins\": [\n        \"Swap numerical discounts for 'special pricing' phrasing\",\n        \"Remove aggressive calls to action and urgency terms\"\n      ],\n      \"strategic_suggestions\": [\n        \"Promote unique LinkedIn features or long-term value in addition to the offer\",\n        \"Use customer testimonials or benefit-driven language to boost appeal\"\n      ]\n    },\n    \"revised_content_preview\": \"Discover special pricing available for a short period on LinkedIn.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Recommendation & Rewrite Agent\",\n    \"timestamp\": \"2024-06-13T14:19:00Z\",\n    \"total_suggestions\": 2\n  }\n}"
+}

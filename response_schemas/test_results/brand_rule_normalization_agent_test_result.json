@@ -1,0 +1,185 @@
+{
+  "agent_name": "Brand Rule Normalization Agent",
+  "agent_id": "697fd499066158e77fde8826",
+  "test_message": "Normalize these extracted rules: Voice: professional, empowering. Tone: trustworthy. Avoid: urgency, superlatives, discounts. Messaging: inclusive, benefit-focused.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:37:55.237794",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "normalized_rules": [
+        {
+          "rule_id": "voice-001",
+          "category": "voice",
+          "rule_text": "Use a professional and empowering voice in all communications.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "We support your journey with expertise and respect.",
+              "Our solutions empower your success."
+            ],
+            "non_compliant": [
+              "Hey there! Let's crush it!",
+              "We\u2019re just like you\u2014relaxed and chill."
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_1"
+          ]
+        },
+        {
+          "rule_id": "tone-001",
+          "category": "tone",
+          "rule_text": "Maintain a trustworthy tone across all channels.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "You can rely on our proven expertise.",
+              "Your privacy and trust are our priority."
+            ],
+            "non_compliant": [
+              "Act now before it\u2019s too late!",
+              "Unbelievable results\u2014guaranteed!"
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_2"
+          ]
+        },
+        {
+          "rule_id": "messaging-001",
+          "category": "messaging",
+          "rule_text": "Messaging must be inclusive and focus on customer benefits.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Our platform helps everyone reach their goals.",
+              "Experience results that matter to you."
+            ],
+            "non_compliant": [
+              "Only for the best and brightest.",
+              "Limited to select individuals."
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_3"
+          ]
+        },
+        {
+          "rule_id": "tone-002",
+          "category": "tone",
+          "rule_text": "Avoid using urgency in communications.",
+          "severity": "recommended",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Discover more when you\u2019re ready."
+            ],
+            "non_compliant": [
+              "Hurry, offer ends soon!",
+              "Don\u2019t miss out!"
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_4"
+          ]
+        },
+        {
+          "rule_id": "tone-003",
+          "category": "tone",
+          "rule_text": "Do not use superlatives in brand messaging.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "We offer quality solutions.",
+              "Our products are reliable."
+            ],
+            "non_compliant": [
+              "The best product on the market.",
+              "Unmatched service!"
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_5"
+          ]
+        },
+        {
+          "rule_id": "messaging-002",
+          "category": "messaging",
+          "rule_text": "Do not reference discounts or price reductions in messaging.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Experience the full value of our services."
+            ],
+            "non_compliant": [
+              "50% off today only!",
+              "Get your discount now!"
+            ]
+          },
+          "source_documents": [
+            "extracted_rule_6"
+          ]
+        }
+      ],
+      "contradictions_resolved": [],
+      "rule_taxonomy": {
+        "voice_rules": 1,
+        "tone_rules": 3,
+        "visual_rules": 0,
+        "messaging_rules": 2,
+        "terminology_rules": 0,
+        "compliance_rules": 0
+      },
+      "total_rules": 6
+    },
+    "metadata": {
+      "agent_name": "Brand Rule Normalization Agent",
+      "timestamp": "2024-06-13T22:13:33Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"normalized_rules\": [\n      {\n        \"rule_id\": \"voice-001\",\n        \"category\": \"voice\",\n        \"rule_text\": \"Use a professional and empowering voice in all communications.\",\n        \"severity\": \"critical\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"We support your journey with expertise and respect.\", \"Our solutions empower your success.\"],\n          \"non_compliant\": [\"Hey there! Let's crush it!\", \"We\u2019re just like you\u2014relaxed and chill.\"]\n        },\n        \"source_documents\": [\"extracted_rule_1\"]\n      },\n      {\n        \"rule_id\": \"tone-001\",\n        \"category\": \"tone\",\n        \"rule_text\": \"Maintain a trustworthy tone across all channels.\",\n        \"severity\": \"critical\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"You can rely on our proven expertise.\", \"Your privacy and trust are our priority.\"],\n          \"non_compliant\": [\"Act now before it\u2019s too late!\", \"Unbelievable results\u2014guaranteed!\"]\n        },\n        \"source_documents\": [\"extracted_rule_2\"]\n      },\n      {\n        \"rule_id\": \"messaging-001\",\n        \"category\": \"messaging\",\n        \"rule_text\": \"Messaging must be inclusive and focus on customer benefits.\",\n        \"severity\": \"critical\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"Our platform helps everyone reach their goals.\", \"Experience results that matter to you.\"],\n          \"non_compliant\": [\"Only for the best and brightest.\", \"Limited to select individuals.\"]\n        },\n        \"source_documents\": [\"extracted_rule_3\"]\n      },\n      {\n        \"rule_id\": \"tone-002\",\n        \"category\": \"tone\",\n        \"rule_text\": \"Avoid using urgency in communications.\",\n        \"severity\": \"recommended\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"Discover more when you\u2019re ready.\"],\n          \"non_compliant\": [\"Hurry, offer ends soon!\", \"Don\u2019t miss out!\"]\n        },\n        \"source_documents\": [\"extracted_rule_4\"]\n      },\n      {\n        \"rule_id\": \"tone-003\",\n        \"category\": \"tone\",\n        \"rule_text\": \"Do not use superlatives in brand messaging.\",\n        \"severity\": \"critical\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"We offer quality solutions.\", \"Our products are reliable.\"],\n          \"non_compliant\": [\"The best product on the market.\", \"Unmatched service!\"]\n        },\n        \"source_documents\": [\"extracted_rule_5\"]\n      },\n      {\n        \"rule_id\": \"messaging-002\",\n        \"category\": \"messaging\",\n        \"rule_text\": \"Do not reference discounts or price reductions in messaging.\",\n        \"severity\": \"critical\",\n        \"applies_to\": [\"website\", \"social\", \"email\", \"events\", \"sales\"],\n        \"examples\": {\n          \"compliant\": [\"Experience the full value of our services.\"],\n          \"non_compliant\": [\"50% off today only!\", \"Get your discount now!\"]\n        },\n        \"source_documents\": [\"extracted_rule_6\"]\n      }\n    ],\n    \"contradictions_resolved\": [],\n    \"rule_taxonomy\": {\n      \"voice_rules\": 1,\n      \"tone_rules\": 3,\n      \"visual_rules\": 0,\n      \"messaging_rules\": 2,\n      \"terminology_rules\": 0,\n      \"compliance_rules\": 0\n    },\n    \"total_rules\": 6\n  },\n  \"metadata\": {\n    \"agent_name\": \"Brand Rule Normalization Agent\",\n    \"timestamp\": \"2024-06-13T22:13:33Z\"\n  }\n}"
+}

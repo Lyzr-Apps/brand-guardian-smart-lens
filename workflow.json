@@ -1,0 +1,164 @@
+{
+  "workflow_name": "Brand Compliance Intelligence & Enforcement",
+  "workflow_type": "manager_subagent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Content Submission",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "brand_compliance_orchestrator",
+      "type": "Agent",
+      "label": "Brand Compliance Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "697fd543066158e77fde8831",
+      "agent_type": "manager",
+      "position": { "x": 350, "y": 200 }
+    },
+    {
+      "id": "brand_knowledge_extraction",
+      "type": "Agent",
+      "label": "Brand Knowledge Extraction Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd480066158e77fde8822",
+      "agent_type": "sub_agent",
+      "has_knowledge_base": true,
+      "position": { "x": 600, "y": 50 }
+    },
+    {
+      "id": "brand_rule_normalization",
+      "type": "Agent",
+      "label": "Brand Rule Normalization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd499066158e77fde8826",
+      "agent_type": "sub_agent",
+      "position": { "x": 600, "y": 120 }
+    },
+    {
+      "id": "content_context_analyzer",
+      "type": "Agent",
+      "label": "Content Context Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd4b4066158e77fde8827",
+      "agent_type": "sub_agent",
+      "position": { "x": 600, "y": 190 }
+    },
+    {
+      "id": "brand_compliance_evaluation",
+      "type": "Agent",
+      "label": "Brand Compliance Evaluation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd4d0d36f070193f6017a",
+      "agent_type": "sub_agent",
+      "position": { "x": 600, "y": 260 }
+    },
+    {
+      "id": "recommendation_rewrite",
+      "type": "Agent",
+      "label": "Recommendation & Rewrite Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd4eb066158e77fde882c",
+      "agent_type": "sub_agent",
+      "position": { "x": 600, "y": 330 }
+    },
+    {
+      "id": "compliance_report_assembly",
+      "type": "Agent",
+      "label": "Compliance Report Assembly Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697fd50f066158e77fde882d",
+      "agent_type": "sub_agent",
+      "position": { "x": 600, "y": 400 }
+    },
+    {
+      "id": "final_output",
+      "type": "Output",
+      "label": "Compliance Report",
+      "nodeCategory": "end",
+      "position": { "x": 850, "y": 200 }
+    }
+  ],
+  "edges": [
+    { "source": "user_input", "target": "brand_compliance_orchestrator" },
+    { "source": "brand_compliance_orchestrator", "target": "brand_knowledge_extraction" },
+    { "source": "brand_knowledge_extraction", "target": "brand_rule_normalization" },
+    { "source": "brand_rule_normalization", "target": "content_context_analyzer" },
+    { "source": "content_context_analyzer", "target": "brand_compliance_evaluation" },
+    { "source": "brand_compliance_evaluation", "target": "recommendation_rewrite" },
+    { "source": "recommendation_rewrite", "target": "compliance_report_assembly" },
+    { "source": "compliance_report_assembly", "target": "brand_compliance_orchestrator" },
+    { "source": "brand_compliance_orchestrator", "target": "final_output" }
+  ],
+  "agents": {
+    "manager": {
+      "agent_id": "697fd543066158e77fde8831",
+      "name": "Brand Compliance Orchestrator",
+      "description": "Coordinates all sub-agents to process brand assets and content, manages workflow sequencing, validates outputs, and produces unified compliance report",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    "sub_agents": [
+      {
+        "agent_id": "697fd480066158e77fde8822",
+        "name": "Brand Knowledge Extraction Agent",
+        "description": "Parses PDFs, PPTs, and documents to extract brand voice, tone, visual rules (textual), messaging principles, terminology guidelines, and compliance constraints",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1,
+        "has_knowledge_base": true,
+        "rag_id": "697fd46f47177de38546dd6e"
+      },
+      {
+        "agent_id": "697fd499066158e77fde8826",
+        "name": "Brand Rule Normalization Agent",
+        "description": "Converts extracted brand rules into structured, reusable guidelines; resolves contradictions across documents; creates unified brand rule taxonomy",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "agent_id": "697fd4b4066158e77fde8827",
+        "name": "Content Context Analyzer Agent",
+        "description": "Analyzes submitted content to determine type (website, social, event, sales), identifies applicable channel-specific strictness, and sets evaluation parameters",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "agent_id": "697fd4d0d36f070193f6017a",
+        "name": "Brand Compliance Evaluation Agent",
+        "description": "Compares content against normalized brand rules; flags violations, risky phrasing, and inconsistencies; classifies severity (Critical/Recommended/Optional)",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "agent_id": "697fd4eb066158e77fde882c",
+        "name": "Recommendation & Rewrite Agent",
+        "description": "Generates compliant alternative text for flagged issues; preserves original intent while fixing brand violations; provides marketing-friendly suggestions",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.5,
+        "top_p": 0.95
+      },
+      {
+        "agent_id": "697fd50f066158e77fde882d",
+        "name": "Compliance Report Assembly Agent",
+        "description": "Produces executive- and marketer-friendly final report with compliance score, issue summary, detailed findings, suggested rewrites, and next steps",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 1
+      }
+    ]
+  }
+}

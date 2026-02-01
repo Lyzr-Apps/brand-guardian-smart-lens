@@ -1,0 +1,113 @@
+{
+  "agent_name": "Compliance Report Assembly Agent",
+  "agent_id": "697fd50f066158e77fde882d",
+  "test_message": "Assemble compliance report: Score: 45/100, Critical issues: 3 (urgency tactics, discount language, superlatives), Suggested rewrite: 'Discover exclusive value with our limited-time program designed to empower your growth.'",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:38:26.280727",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "executive_summary": {
+        "compliance_score": 45,
+        "overall_status": "needs_review",
+        "content_type": "promotional copy",
+        "key_findings": [
+          "Low compliance score due to 3 critical issues identified",
+          "Improper use of urgency tactics creates regulatory risk",
+          "Discount language not substantiated or policy-compliant",
+          "Use of superlatives violates advertising standards",
+          "Suggested rewrite aligns more closely with compliance requirements"
+        ],
+        "critical_issues_count": 3,
+        "recommended_action": "revise_major"
+      },
+      "detailed_findings": {
+        "violations": [
+          {
+            "violation_id": "V001",
+            "severity": "critical",
+            "category": "Urgency Tactics",
+            "issue": "Uses unsubstantiated urgency tactics that may mislead consumers.",
+            "flagged_text": "limited-time",
+            "suggested_fix": "Use clear, factual statements on offer validity instead of urgency cues.",
+            "location": "headline"
+          },
+          {
+            "violation_id": "V002",
+            "severity": "critical",
+            "category": "Discount Language",
+            "issue": "Mentions discounts/promotions without proper terms or substantiation.",
+            "flagged_text": "exclusive value",
+            "suggested_fix": "Ensure all value or discount claims are substantiated and terms are disclosed.",
+            "location": "body"
+          },
+          {
+            "violation_id": "V003",
+            "severity": "critical",
+            "category": "Superlatives",
+            "issue": "Uses superlatives which may be considered misleading without clear substantiation.",
+            "flagged_text": "empower your growth",
+            "suggested_fix": "Focus on factual benefits, avoid exaggeration or subjective claims.",
+            "location": "body"
+          }
+        ],
+        "positive_aspects": [
+          "Copy is concise and focused on customer benefits",
+          "No prohibited or sensitive categories referenced",
+          "Rewrite suggestion moves toward compliance"
+        ],
+        "risk_assessment": "Overall risk is high due to multiple critical issues. Potential for regulatory or reputational consequences if published as-is."
+      },
+      "recommendations": {
+        "immediate_actions": [
+          "Remove or modify urgency language to eliminate pressure tactics",
+          "Substantiate any discount or value claims, or revise to focus on genuine benefits",
+          "Eliminate or tone down superlative claims unless factual justification is possible"
+        ],
+        "suggested_improvements": [
+          "Adopt the suggested rewrite to align with best practices and compliance requirements",
+          "Provide disclosures for any offers or claims made",
+          "Implement legal review for all future promotional copy"
+        ],
+        "best_practices": [
+          "Regular compliance training for marketing staff",
+          "Maintain templates vetted by legal for all promotional content",
+          "Continually monitor evolving advertising regulations"
+        ]
+      },
+      "next_steps": {
+        "for_marketing_team": [
+          "Revise promotional copy using the approved template and recommended language",
+          "Submit revised copy for compliance review before launch",
+          "Ensure all claims are accompanied by any necessary disclaimers"
+        ],
+        "for_legal_review": [
+          "Review new promotional copy for substantiation of all claims",
+          "Approve value/discount language compliance before campaign execution"
+        ],
+        "timeline_recommendation": "urgent"
+      },
+      "appendix": {
+        "rules_applied": 7,
+        "documents_referenced": [
+          "Advertising Standards Policy",
+          "Discount and Promotional Claims Guidelines",
+          "Brand Voice Compliance Manual"
+        ],
+        "analysis_metadata": {
+          "content_length": "1 headline, 1 body sentence",
+          "channel": "Marketing/Promotional Material",
+          "strictness_level": "high"
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Compliance Report Assembly Agent",
+      "timestamp": "2024-06-17T12:00:00Z",
+      "report_version": "1.0"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"executive_summary\": {\n      \"compliance_score\": 45,\n      \"overall_status\": \"needs_review\",\n      \"content_type\": \"promotional copy\",\n      \"key_findings\": [\n        \"Low compliance score due to 3 critical issues identified\",\n        \"Improper use of urgency tactics creates regulatory risk\",\n        \"Discount language not substantiated or policy-compliant\",\n        \"Use of superlatives violates advertising standards\",\n        \"Suggested rewrite aligns more closely with compliance requirements\"\n      ],\n      \"critical_issues_count\": 3,\n      \"recommended_action\": \"revise_major\"\n    },\n    \"detailed_findings\": {\n      \"violations\": [\n        {\n          \"violation_id\": \"V001\",\n          \"severity\": \"critical\",\n          \"category\": \"Urgency Tactics\",\n          \"issue\": \"Uses unsubstantiated urgency tactics that may mislead consumers.\",\n          \"flagged_text\": \"limited-time\",\n          \"suggested_fix\": \"Use clear, factual statements on offer validity instead of urgency cues.\",\n          \"location\": \"headline\"\n        },\n        {\n          \"violation_id\": \"V002\",\n          \"severity\": \"critical\",\n          \"category\": \"Discount Language\",\n          \"issue\": \"Mentions discounts/promotions without proper terms or substantiation.\",\n          \"flagged_text\": \"exclusive value\",\n          \"suggested_fix\": \"Ensure all value or discount claims are substantiated and terms are disclosed.\",\n          \"location\": \"body\"\n        },\n        {\n          \"violation_id\": \"V003\",\n          \"severity\": \"critical\",\n          \"category\": \"Superlatives\",\n          \"issue\": \"Uses superlatives which may be considered misleading without clear substantiation.\",\n          \"flagged_text\": \"empower your growth\",\n          \"suggested_fix\": \"Focus on factual benefits, avoid exaggeration or subjective claims.\",\n          \"location\": \"body\"\n        }\n      ],\n      \"positive_aspects\": [\n        \"Copy is concise and focused on customer benefits\",\n        \"No prohibited or sensitive categories referenced\",\n        \"Rewrite suggestion moves toward compliance\"\n      ],\n      \"risk_assessment\": \"Overall risk is high due to multiple critical issues. Potential for regulatory or reputational consequences if published as-is.\"\n    },\n    \"recommendations\": {\n      \"immediate_actions\": [\n        \"Remove or modify urgency language to eliminate pressure tactics\",\n        \"Substantiate any discount or value claims, or revise to focus on genuine benefits\",\n        \"Eliminate or tone down superlative claims unless factual justification is possible\"\n      ],\n      \"suggested_improvements\": [\n        \"Adopt the suggested rewrite to align with best practices and compliance requirements\",\n        \"Provide disclosures for any offers or claims made\",\n        \"Implement legal review for all future promotional copy\"\n      ],\n      \"best_practices\": [\n        \"Regular compliance training for marketing staff\",\n        \"Maintain templates vetted by legal for all promotional content\",\n        \"Continually monitor evolving advertising regulations\"\n      ]\n    },\n    \"next_steps\": {\n      \"for_marketing_team\": [\n        \"Revise promotional copy using the approved template and recommended language\",\n        \"Submit revised copy for compliance review before launch\",\n        \"Ensure all claims are accompanied by any necessary disclaimers\"\n      ],\n      \"for_legal_review\": [\n        \"Review new promotional copy for substantiation of all claims\",\n        \"Approve value/discount language compliance before campaign execution\"\n      ],\n      \"timeline_recommendation\": \"urgent\"\n    },\n    \"appendix\": {\n      \"rules_applied\": 7,\n      \"documents_referenced\": [\n        \"Advertising Standards Policy\",\n        \"Discount and Promotional Claims Guidelines\",\n        \"Brand Voice Compliance Manual\"\n      ],\n      \"analysis_metadata\": {\n        \"content_length\": \"1 headline, 1 body sentence\",\n        \"channel\": \"Marketing/Promotional Material\",\n        \"strictness_level\": \"high\"\n      }\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Compliance Report Assembly Agent\",\n    \"timestamp\": \"2024-06-17T12:00:00Z\",\n    \"report_version\": \"1.0\"\n  }\n}"
+}

@@ -1,0 +1,74 @@
+{
+  "agent_name": "Brand Compliance Evaluation Agent",
+  "agent_id": "697fd4d0d36f070193f6017a",
+  "test_message": "Evaluate compliance: Content: 'Buy now! Limited time offer! Get 50% off today only!' against rules: Avoid urgency tactics, superlatives, discount language. Use professional, empowering tone.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:38:06.533388",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "compliance_score": 30,
+      "overall_status": "non_compliant",
+      "violations": [
+        {
+          "violation_id": "v1",
+          "rule_violated": "Avoid urgency tactics",
+          "severity": "critical",
+          "category": "messaging",
+          "location": "Content: 'Buy now! Limited time offer! Get 50% off today only!'",
+          "flagged_text": "Buy now! Limited time offer! ... today only!",
+          "issue_description": "Uses multiple urgency tactics ('Buy now!', 'Limited time offer!', 'today only!') prohibited by brand rules.",
+          "risk_level": "high"
+        },
+        {
+          "violation_id": "v2",
+          "rule_violated": "Avoid discount language",
+          "severity": "critical",
+          "category": "messaging",
+          "location": "Content: 'Buy now! Limited time offer! Get 50% off today only!'",
+          "flagged_text": "Get 50% off",
+          "issue_description": "Discount language violates explicit brand rule to avoid such phrasing.",
+          "risk_level": "high"
+        },
+        {
+          "violation_id": "v3",
+          "rule_violated": "Use professional, empowering tone",
+          "severity": "recommended",
+          "category": "tone",
+          "location": "Content: 'Buy now! Limited time offer! Get 50% off today only!'",
+          "flagged_text": "Buy now! Limited time offer!",
+          "issue_description": "Direct sales language and urgency detract from a professional, empowering tone required by the brand.",
+          "risk_level": "medium"
+        }
+      ],
+      "risky_phrasing": [
+        {
+          "text": "Buy now! Limited time offer! Get 50% off today only!",
+          "reason": "Driven by aggressive sales tactics and urgency, which can erode trust and are flagged by brand rules.",
+          "suggestion": "Highlight the value and benefits in a professional, confident manner without rush or discounts. E.g., 'Discover our latest solutions designed to empower your success.'"
+        }
+      ],
+      "compliance_summary": {
+        "total_violations": 3,
+        "critical_count": 2,
+        "recommended_count": 1,
+        "optional_count": 0,
+        "categories_affected": [
+          "messaging",
+          "tone"
+        ]
+      },
+      "positive_findings": [
+        "Message is concise and clear."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Brand Compliance Evaluation Agent",
+      "timestamp": "2024-06-13T16:52:12Z",
+      "rules_checked": 4
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"compliance_score\": 30,\n    \"overall_status\": \"non_compliant\",\n    \"violations\": [\n      {\n        \"violation_id\": \"v1\",\n        \"rule_violated\": \"Avoid urgency tactics\",\n        \"severity\": \"critical\",\n        \"category\": \"messaging\",\n        \"location\": \"Content: 'Buy now! Limited time offer! Get 50% off today only!'\",\n        \"flagged_text\": \"Buy now! Limited time offer! ... today only!\",\n        \"issue_description\": \"Uses multiple urgency tactics ('Buy now!', 'Limited time offer!', 'today only!') prohibited by brand rules.\",\n        \"risk_level\": \"high\"\n      },\n      {\n        \"violation_id\": \"v2\",\n        \"rule_violated\": \"Avoid discount language\",\n        \"severity\": \"critical\",\n        \"category\": \"messaging\",\n        \"location\": \"Content: 'Buy now! Limited time offer! Get 50% off today only!'\",\n        \"flagged_text\": \"Get 50% off\",\n        \"issue_description\": \"Discount language violates explicit brand rule to avoid such phrasing.\",\n        \"risk_level\": \"high\"\n      },\n      {\n        \"violation_id\": \"v3\",\n        \"rule_violated\": \"Use professional, empowering tone\",\n        \"severity\": \"recommended\",\n        \"category\": \"tone\",\n        \"location\": \"Content: 'Buy now! Limited time offer! Get 50% off today only!'\",\n        \"flagged_text\": \"Buy now! Limited time offer!\",\n        \"issue_description\": \"Direct sales language and urgency detract from a professional, empowering tone required by the brand.\",\n        \"risk_level\": \"medium\"\n      }\n    ],\n    \"risky_phrasing\": [\n      {\n        \"text\": \"Buy now! Limited time offer! Get 50% off today only!\",\n        \"reason\": \"Driven by aggressive sales tactics and urgency, which can erode trust and are flagged by brand rules.\",\n        \"suggestion\": \"Highlight the value and benefits in a professional, confident manner without rush or discounts. E.g., 'Discover our latest solutions designed to empower your success.'\"\n      }\n    ],\n    \"compliance_summary\": {\n      \"total_violations\": 3,\n      \"critical_count\": 2,\n      \"recommended_count\": 1,\n      \"optional_count\": 0,\n      \"categories_affected\": [\"messaging\", \"tone\"]\n    },\n    \"positive_findings\": [\n      \"Message is concise and clear.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Brand Compliance Evaluation Agent\",\n    \"timestamp\": \"2024-06-13T16:52:12Z\",\n    \"rules_checked\": 4\n  }\n}"
+}

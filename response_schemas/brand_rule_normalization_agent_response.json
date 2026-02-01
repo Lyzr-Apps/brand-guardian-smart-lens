@@ -1,0 +1,256 @@
+{
+  "agent_name": "Brand Rule Normalization Agent",
+  "agent_id": "697fd499066158e77fde8826",
+  "agent_purpose": "assistant",
+  "description": "Normalizes extracted brand rules into structured format with rule IDs, categories, severity levels, and examples",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "normalized_rules": [
+        {
+          "rule_id": "string",
+          "category": "string",
+          "rule_text": "string",
+          "severity": "string",
+          "applies_to": [
+            "string"
+          ],
+          "examples": {
+            "compliant": [
+              "string"
+            ],
+            "non_compliant": [
+              "string"
+            ]
+          },
+          "source_documents": [
+            "string"
+          ]
+        }
+      ],
+      "contradictions_resolved": [
+        {
+          "conflict": "string",
+          "resolution": "string",
+          "rationale": "string"
+        }
+      ],
+      "rule_taxonomy": {
+        "voice_rules": "number",
+        "tone_rules": "number",
+        "visual_rules": "number",
+        "messaging_rules": "number",
+        "terminology_rules": "number",
+        "compliance_rules": "number"
+      },
+      "total_rules": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "normalized_rules": [
+        {
+          "rule_id": "voice-001",
+          "category": "voice",
+          "rule_text": "Use a confident and authoritative voice in all communications.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Our solution leads the industry in reliability.",
+              "We deliver results with certainty and expertise."
+            ],
+            "non_compliant": [
+              "Maybe our solution works for you.",
+              "We think we could help, perhaps."
+            ]
+          },
+          "source_documents": [
+            "Brand Guidelines v2.pdf"
+          ]
+        },
+        {
+          "rule_id": "visual-001",
+          "category": "visual",
+          "rule_text": "Always use the primary brand color (Pantone 300C) for all headings and key graphics.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Website header uses Pantone 300C.",
+              "Social graphics use Pantone 300C for headlines."
+            ],
+            "non_compliant": [
+              "Header uses green instead of Pantone 300C.",
+              "Graphics use multiple non-brand colors."
+            ]
+          },
+          "source_documents": [
+            "Brand Visual Standards 2023.docx"
+          ]
+        },
+        {
+          "rule_id": "compliance-001",
+          "category": "compliance",
+          "rule_text": "All marketing emails must include an unsubscribe link and comply with CAN-SPAM Act.",
+          "severity": "critical",
+          "applies_to": [
+            "email"
+          ],
+          "examples": {
+            "compliant": [
+              "Marketing email footer: 'Click here to unsubscribe.'"
+            ],
+            "non_compliant": [
+              "No unsubscribe link present.",
+              "Unsubscribe link is hidden or non-functional."
+            ]
+          },
+          "source_documents": [
+            "Legal Marketing Compliance 2024.pdf"
+          ]
+        }
+      ],
+      "contradictions_resolved": [
+        {
+          "conflict": "Visual: One doc allows alternate blues for headings; another mandates only Pantone 300C.",
+          "resolution": "Mandate only Pantone 300C for all headings and key graphics.",
+          "rationale": "Strictest interpretation ensures consistent brand recognition and avoids dilution."
+        }
+      ],
+      "rule_taxonomy": {
+        "voice_rules": 1,
+        "tone_rules": 0,
+        "visual_rules": 1,
+        "messaging_rules": 0,
+        "terminology_rules": 0,
+        "compliance_rules": 1
+      },
+      "total_rules": 3
+    },
+    "metadata": {
+      "agent_name": "Brand Rule Normalization Agent",
+      "timestamp": "2024-06-15T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:14.653552",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "normalized_rules": [
+        {
+          "rule_id": "voice-001",
+          "category": "voice",
+          "rule_text": "Use a confident and authoritative voice in all communications.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Our solution leads the industry in reliability.",
+              "We deliver results with certainty and expertise."
+            ],
+            "non_compliant": [
+              "Maybe our solution works for you.",
+              "We think we could help, perhaps."
+            ]
+          },
+          "source_documents": [
+            "Brand Guidelines v2.pdf"
+          ]
+        },
+        {
+          "rule_id": "visual-001",
+          "category": "visual",
+          "rule_text": "Always use the primary brand color (Pantone 300C) for all headings and key graphics.",
+          "severity": "critical",
+          "applies_to": [
+            "website",
+            "social",
+            "email",
+            "events",
+            "sales"
+          ],
+          "examples": {
+            "compliant": [
+              "Website header uses Pantone 300C.",
+              "Social graphics use Pantone 300C for headlines."
+            ],
+            "non_compliant": [
+              "Header uses green instead of Pantone 300C.",
+              "Graphics use multiple non-brand colors."
+            ]
+          },
+          "source_documents": [
+            "Brand Visual Standards 2023.docx"
+          ]
+        },
+        {
+          "rule_id": "compliance-001",
+          "category": "compliance",
+          "rule_text": "All marketing emails must include an unsubscribe link and comply with CAN-SPAM Act.",
+          "severity": "critical",
+          "applies_to": [
+            "email"
+          ],
+          "examples": {
+            "compliant": [
+              "Marketing email footer: 'Click here to unsubscribe.'"
+            ],
+            "non_compliant": [
+              "No unsubscribe link present.",
+              "Unsubscribe link is hidden or non-functional."
+            ]
+          },
+          "source_documents": [
+            "Legal Marketing Compliance 2024.pdf"
+          ]
+        }
+      ],
+      "contradictions_resolved": [
+        {
+          "conflict": "Visual: One doc allows alternate blues for headings; another mandates only Pantone 300C.",
+          "resolution": "Mandate only Pantone 300C for all headings and key graphics.",
+          "rationale": "Strictest interpretation ensures consistent brand recognition and avoids dilution."
+        }
+      ],
+      "rule_taxonomy": {
+        "voice_rules": 1,
+        "tone_rules": 0,
+        "visual_rules": 1,
+        "messaging_rules": 0,
+        "terminology_rules": 0,
+        "compliance_rules": 1
+      },
+      "total_rules": 3
+    },
+    "metadata": {
+      "agent_name": "Brand Rule Normalization Agent",
+      "timestamp": "2024-06-15T15:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "agent_name": "Content Context Analyzer Agent",
+  "agent_id": "697fd4b4066158e77fde8827",
+  "agent_purpose": "assistant",
+  "description": "Analyzes content context including channel, audience, strictness level, and evaluation parameters",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "content_type": "string",
+      "channel": "string",
+      "audience": {
+        "type": "string",
+        "demographics": "string",
+        "tone_expectation": "string"
+      },
+      "strictness_level": "string",
+      "strictness_rationale": "string",
+      "evaluation_parameters": {
+        "check_voice_tone": "boolean",
+        "check_visual_compliance": "boolean",
+        "check_terminology": "boolean",
+        "check_messaging_alignment": "boolean",
+        "check_legal_compliance": "boolean",
+        "custom_checks": [
+          "string"
+        ]
+      },
+      "content_metadata": {
+        "word_count": "number",
+        "has_images": "boolean",
+        "has_links": "boolean",
+        "language": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "content_type": "email",
+      "channel": "marketing email campaign",
+      "audience": {
+        "type": "B2C",
+        "demographics": "general consumers interested in product promotions",
+        "tone_expectation": "friendly"
+      },
+      "strictness_level": "medium",
+      "strictness_rationale": "Marketing emails to consumers require adherence to brand guidelines, consumer protection regulations, and CAN-SPAM compliance; however, they are not as strict as public websites or legal material.",
+      "evaluation_parameters": {
+        "check_voice_tone": true,
+        "check_visual_compliance": true,
+        "check_terminology": true,
+        "check_messaging_alignment": true,
+        "check_legal_compliance": true,
+        "custom_checks": [
+          "check opt-out/unsubscribe link presence",
+          "confirm accurate promotional claims"
+        ]
+      },
+      "content_metadata": {
+        "word_count": 150,
+        "has_images": true,
+        "has_links": true,
+        "language": "English"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Context Analyzer Agent",
+      "timestamp": "2024-06-13T16:35:42Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:18.640217",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "content_type": "email",
+      "channel": "marketing email campaign",
+      "audience": {
+        "type": "B2C",
+        "demographics": "general consumers interested in product promotions",
+        "tone_expectation": "friendly"
+      },
+      "strictness_level": "medium",
+      "strictness_rationale": "Marketing emails to consumers require adherence to brand guidelines, consumer protection regulations, and CAN-SPAM compliance; however, they are not as strict as public websites or legal material.",
+      "evaluation_parameters": {
+        "check_voice_tone": true,
+        "check_visual_compliance": true,
+        "check_terminology": true,
+        "check_messaging_alignment": true,
+        "check_legal_compliance": true,
+        "custom_checks": [
+          "check opt-out/unsubscribe link presence",
+          "confirm accurate promotional claims"
+        ]
+      },
+      "content_metadata": {
+        "word_count": 150,
+        "has_images": true,
+        "has_links": true,
+        "language": "English"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Context Analyzer Agent",
+      "timestamp": "2024-06-13T16:35:42Z"
+    }
+  }
+}

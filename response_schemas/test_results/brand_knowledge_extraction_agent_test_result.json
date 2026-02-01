@@ -1,0 +1,59 @@
+{
+  "agent_name": "Brand Knowledge Extraction Agent",
+  "agent_id": "697fd480066158e77fde8822",
+  "test_message": "Extract brand rules from this guideline: Our brand voice is professional, empowering, and trustworthy. Avoid urgency tactics, superlatives, and discount language. Use inclusive, benefit-focused messaging.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:37:44.979978",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "brand_voice": {
+        "tone": [
+          "professional",
+          "empowering",
+          "trustworthy"
+        ],
+        "personality_traits": [
+          "inclusive",
+          "benefit-focused"
+        ],
+        "voice_guidelines": "Our brand voice is professional, empowering, and trustworthy. Use inclusive, benefit-focused messaging."
+      },
+      "visual_rules_textual": {
+        "logo_usage": "",
+        "color_guidelines": "",
+        "typography_rules": "",
+        "imagery_guidelines": ""
+      },
+      "messaging_principles": [
+        "Avoid urgency tactics",
+        "Avoid superlatives",
+        "Avoid discount language",
+        "Use inclusive messaging",
+        "Emphasize benefits in messaging"
+      ],
+      "terminology": {
+        "approved_terms": [
+          "inclusive",
+          "benefit-focused"
+        ],
+        "banned_terms": [
+          "urgency tactics",
+          "superlatives",
+          "discount language"
+        ],
+        "preferred_phrases": {}
+      },
+      "compliance_constraints": [],
+      "document_sources": []
+    },
+    "metadata": {
+      "agent_name": "Brand Knowledge Extraction Agent",
+      "timestamp": "2024-06-11T18:27:03.857Z",
+      "documents_processed": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"brand_voice\": {\n      \"tone\": [\"professional\", \"empowering\", \"trustworthy\"],\n      \"personality_traits\": [\"inclusive\", \"benefit-focused\"],\n      \"voice_guidelines\": \"Our brand voice is professional, empowering, and trustworthy. Use inclusive, benefit-focused messaging.\"\n    },\n    \"visual_rules_textual\": {\n      \"logo_usage\": \"\",\n      \"color_guidelines\": \"\",\n      \"typography_rules\": \"\",\n      \"imagery_guidelines\": \"\"\n    },\n    \"messaging_principles\": [\n      \"Avoid urgency tactics\",\n      \"Avoid superlatives\",\n      \"Avoid discount language\",\n      \"Use inclusive messaging\",\n      \"Emphasize benefits in messaging\"\n    ],\n    \"terminology\": {\n      \"approved_terms\": [\"inclusive\", \"benefit-focused\"],\n      \"banned_terms\": [\"urgency tactics\", \"superlatives\", \"discount language\"],\n      \"preferred_phrases\": {}\n    },\n    \"compliance_constraints\": [],\n    \"document_sources\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Brand Knowledge Extraction Agent\",\n    \"timestamp\": \"2024-06-11T18:27:03.857Z\",\n    \"documents_processed\": 0\n  }\n}"
+}

@@ -1,0 +1,47 @@
+{
+  "agent_name": "Content Context Analyzer Agent",
+  "agent_id": "697fd4b4066158e77fde8827",
+  "test_message": "Analyze context for: 'Buy now! Limited time offer! Get 50% off today only!' - Channel: LinkedIn, Region: North America, Strictness: Strict",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T22:37:59.565339",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "content_type": "ad",
+      "channel": "LinkedIn",
+      "audience": {
+        "type": "B2B",
+        "demographics": "Professionals, business decision-makers in North America",
+        "tone_expectation": "professional"
+      },
+      "strictness_level": "high",
+      "strictness_rationale": "LinkedIn is a professional B2B platform, and regional regulatory guidelines (North America) demand strict adherence to truthful advertising, disclosure, and professional tone. 'Strictness: Strict' also directly mandates high compliance.",
+      "evaluation_parameters": {
+        "check_voice_tone": true,
+        "check_visual_compliance": true,
+        "check_terminology": true,
+        "check_messaging_alignment": true,
+        "check_legal_compliance": true,
+        "custom_checks": [
+          "Ensure urgency messaging ('Limited time offer!') is not misleading or deceptive",
+          "Verify that discount claims ('50% off') are substantiated and compliant with local regulations",
+          "Check for required disclaimers if offer restrictions apply",
+          "Confirm professional tone suitable for LinkedIn audience"
+        ]
+      },
+      "content_metadata": {
+        "word_count": 10,
+        "has_images": false,
+        "has_links": false,
+        "language": "English"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Context Analyzer Agent",
+      "timestamp": "2024-06-18T10:25:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"content_type\": \"ad\",\n    \"channel\": \"LinkedIn\",\n    \"audience\": {\n      \"type\": \"B2B\",\n      \"demographics\": \"Professionals, business decision-makers in North America\",\n      \"tone_expectation\": \"professional\"\n    },\n    \"strictness_level\": \"high\",\n    \"strictness_rationale\": \"LinkedIn is a professional B2B platform, and regional regulatory guidelines (North America) demand strict adherence to truthful advertising, disclosure, and professional tone. 'Strictness: Strict' also directly mandates high compliance.\",\n    \"evaluation_parameters\": {\n      \"check_voice_tone\": true,\n      \"check_visual_compliance\": true,\n      \"check_terminology\": true,\n      \"check_messaging_alignment\": true,\n      \"check_legal_compliance\": true,\n      \"custom_checks\": [\n        \"Ensure urgency messaging ('Limited time offer!') is not misleading or deceptive\",\n        \"Verify that discount claims ('50% off') are substantiated and compliant with local regulations\",\n        \"Check for required disclaimers if offer restrictions apply\",\n        \"Confirm professional tone suitable for LinkedIn audience\"\n      ]\n    },\n    \"content_metadata\": {\n      \"word_count\": 10,\n      \"has_images\": false,\n      \"has_links\": false,\n      \"language\": \"English\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Content Context Analyzer Agent\",\n    \"timestamp\": \"2024-06-18T10:25:30Z\"\n  }\n}"
+}

@@ -1,0 +1,142 @@
+{
+  "agent_name": "Brand Compliance Evaluation Agent",
+  "agent_id": "697fd4d0d36f070193f6017a",
+  "agent_purpose": "assistant",
+  "description": "Evaluates content compliance against brand rules, identifies violations, and provides compliance scoring",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "compliance_score": "number",
+      "overall_status": "string",
+      "violations": [
+        {
+          "violation_id": "string",
+          "rule_violated": "string",
+          "severity": "string",
+          "category": "string",
+          "location": "string",
+          "flagged_text": "string",
+          "issue_description": "string",
+          "risk_level": "string"
+        }
+      ],
+      "risky_phrasing": [
+        {
+          "text": "string",
+          "reason": "string",
+          "suggestion": "string"
+        }
+      ],
+      "compliance_summary": {
+        "total_violations": "number",
+        "critical_count": "number",
+        "recommended_count": "number",
+        "optional_count": "number",
+        "categories_affected": [
+          "string"
+        ]
+      },
+      "positive_findings": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "rules_checked": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "compliance_score": 92,
+      "overall_status": "compliant",
+      "violations": [
+        {
+          "violation_id": "V001",
+          "rule_violated": "Brand tone consistency - avoid informal greetings",
+          "severity": "recommended",
+          "category": "tone",
+          "location": "Beginning of content",
+          "flagged_text": "Hello,",
+          "issue_description": "Using an informal greeting may not align with the brand's professional tone guidelines.",
+          "risk_level": "low"
+        }
+      ],
+      "risky_phrasing": [
+        {
+          "text": "provide a sample response",
+          "reason": "May be too generic and lacks brand-specific voice.",
+          "suggestion": "Please see an example of how our brand responds to compliance inquiries."
+        }
+      ],
+      "compliance_summary": {
+        "total_violations": 1,
+        "critical_count": 0,
+        "recommended_count": 1,
+        "optional_count": 0,
+        "categories_affected": [
+          "tone"
+        ]
+      },
+      "positive_findings": [
+        "Content is clear and direct.",
+        "No legal or compliance-critical violations detected.",
+        "Message is concise and easy to understand."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Brand Compliance Evaluation Agent",
+      "timestamp": "2024-06-16T10:13:00Z",
+      "rules_checked": 8
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:23.997184",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "compliance_score": 92,
+      "overall_status": "compliant",
+      "violations": [
+        {
+          "violation_id": "V001",
+          "rule_violated": "Brand tone consistency - avoid informal greetings",
+          "severity": "recommended",
+          "category": "tone",
+          "location": "Beginning of content",
+          "flagged_text": "Hello,",
+          "issue_description": "Using an informal greeting may not align with the brand's professional tone guidelines.",
+          "risk_level": "low"
+        }
+      ],
+      "risky_phrasing": [
+        {
+          "text": "provide a sample response",
+          "reason": "May be too generic and lacks brand-specific voice.",
+          "suggestion": "Please see an example of how our brand responds to compliance inquiries."
+        }
+      ],
+      "compliance_summary": {
+        "total_violations": 1,
+        "critical_count": 0,
+        "recommended_count": 1,
+        "optional_count": 0,
+        "categories_affected": [
+          "tone"
+        ]
+      },
+      "positive_findings": [
+        "Content is clear and direct.",
+        "No legal or compliance-critical violations detected.",
+        "Message is concise and easy to understand."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Brand Compliance Evaluation Agent",
+      "timestamp": "2024-06-16T10:13:00Z",
+      "rules_checked": 8
+    }
+  }
+}

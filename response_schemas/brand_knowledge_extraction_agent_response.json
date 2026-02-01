@@ -1,0 +1,175 @@
+{
+  "agent_name": "Brand Knowledge Extraction Agent",
+  "agent_id": "697fd480066158e77fde8822",
+  "agent_purpose": "assistant",
+  "description": "Extracts brand voice, visual rules, messaging principles, and terminology from brand guidelines",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "brand_voice": {
+        "tone": [
+          "string"
+        ],
+        "personality_traits": [
+          "string"
+        ],
+        "voice_guidelines": "string"
+      },
+      "visual_rules_textual": {
+        "logo_usage": "string",
+        "color_guidelines": "string",
+        "typography_rules": "string",
+        "imagery_guidelines": "string"
+      },
+      "messaging_principles": [
+        "string"
+      ],
+      "terminology": {
+        "approved_terms": [
+          "string"
+        ],
+        "banned_terms": [
+          "string"
+        ],
+        "preferred_phrases": {
+          "cost-saving": "string",
+          "employee": "string"
+        }
+      },
+      "compliance_constraints": [
+        "string"
+      ],
+      "document_sources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_processed": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "brand_voice": {
+        "tone": [
+          "friendly",
+          "professional",
+          "approachable"
+        ],
+        "personality_traits": [
+          "trustworthy",
+          "innovative",
+          "reliable"
+        ],
+        "voice_guidelines": "Our brand voice should remain confident yet accessible, using plain language that communicates expertise without jargon. Always prioritize clarity, and balance enthusiasm with professionalism."
+      },
+      "visual_rules_textual": {
+        "logo_usage": "The logo must always have clear space equal to the height of the letter 'A' in the wordmark on all sides and should only appear on white or branded color backgrounds for optimal visibility.",
+        "color_guidelines": "Primary colors are Brand Blue (#0047AB), Accent Green (#00C853), and Support Gray (#F5F7FA). Use Brand Blue for headings and call-to-actions, Accent Green for highlights, and Support Gray for backgrounds.",
+        "typography_rules": "Headings use Montserrat Bold, body text uses Open Sans Regular, and captions use Open Sans Italic. Avoid decorative or script fonts.",
+        "imagery_guidelines": "Use high-resolution photography that feels natural and candid. Avoid staged or heavily edited images. All graphics should use branded color overlays when appropriate."
+      },
+      "messaging_principles": [
+        "Lead with benefits, not features",
+        "Communicate clearly and concisely",
+        "Always align with the brand mission",
+        "Use inclusive language"
+      ],
+      "terminology": {
+        "approved_terms": [
+          "customer-centric",
+          "innovative solutions",
+          "trusted partner"
+        ],
+        "banned_terms": [
+          "cheap",
+          "cutting-edge",
+          "synergy"
+        ],
+        "preferred_phrases": {
+          "cost-saving": "efficient",
+          "employee": "team member"
+        }
+      },
+      "compliance_constraints": [
+        "All marketing collateral must comply with ADA accessibility guidelines",
+        "Include trademark symbol\u00ae on first mention of the product name",
+        "Follow GDPR requirements for any communication involving customer data"
+      ],
+      "document_sources": [
+        "Brand_Guidelines_2024.pdf",
+        "Visual_Standards_v2.pptx"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Brand Knowledge Extraction Agent",
+      "timestamp": "2024-06-13T15:45:00Z",
+      "documents_processed": 2
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:06.773143",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "brand_voice": {
+        "tone": [
+          "friendly",
+          "professional",
+          "approachable"
+        ],
+        "personality_traits": [
+          "trustworthy",
+          "innovative",
+          "reliable"
+        ],
+        "voice_guidelines": "Our brand voice should remain confident yet accessible, using plain language that communicates expertise without jargon. Always prioritize clarity, and balance enthusiasm with professionalism."
+      },
+      "visual_rules_textual": {
+        "logo_usage": "The logo must always have clear space equal to the height of the letter 'A' in the wordmark on all sides and should only appear on white or branded color backgrounds for optimal visibility.",
+        "color_guidelines": "Primary colors are Brand Blue (#0047AB), Accent Green (#00C853), and Support Gray (#F5F7FA). Use Brand Blue for headings and call-to-actions, Accent Green for highlights, and Support Gray for backgrounds.",
+        "typography_rules": "Headings use Montserrat Bold, body text uses Open Sans Regular, and captions use Open Sans Italic. Avoid decorative or script fonts.",
+        "imagery_guidelines": "Use high-resolution photography that feels natural and candid. Avoid staged or heavily edited images. All graphics should use branded color overlays when appropriate."
+      },
+      "messaging_principles": [
+        "Lead with benefits, not features",
+        "Communicate clearly and concisely",
+        "Always align with the brand mission",
+        "Use inclusive language"
+      ],
+      "terminology": {
+        "approved_terms": [
+          "customer-centric",
+          "innovative solutions",
+          "trusted partner"
+        ],
+        "banned_terms": [
+          "cheap",
+          "cutting-edge",
+          "synergy"
+        ],
+        "preferred_phrases": {
+          "cost-saving": "efficient",
+          "employee": "team member"
+        }
+      },
+      "compliance_constraints": [
+        "All marketing collateral must comply with ADA accessibility guidelines",
+        "Include trademark symbol\u00ae on first mention of the product name",
+        "Follow GDPR requirements for any communication involving customer data"
+      ],
+      "document_sources": [
+        "Brand_Guidelines_2024.pdf",
+        "Visual_Standards_v2.pptx"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Brand Knowledge Extraction Agent",
+      "timestamp": "2024-06-13T15:45:00Z",
+      "documents_processed": 2
+    }
+  }
+}

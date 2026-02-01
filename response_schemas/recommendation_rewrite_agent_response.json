@@ -1,0 +1,157 @@
+{
+  "agent_name": "Recommendation & Rewrite Agent",
+  "agent_id": "697fd4eb066158e77fde882c",
+  "agent_purpose": "assistant",
+  "description": "Generates compliant content rewrites and recommendations based on identified violations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "rewrites": [
+        {
+          "violation_id": "string",
+          "original_text": "string",
+          "issue": "string",
+          "recommended_rewrite": "string",
+          "alternative_rewrites": [
+            "string"
+          ],
+          "explanation": "string",
+          "preserves_intent": "boolean",
+          "marketing_impact": "string"
+        }
+      ],
+      "general_recommendations": [
+        {
+          "category": "string",
+          "recommendation": "string",
+          "examples": [
+            "string"
+          ],
+          "priority": "string"
+        }
+      ],
+      "content_improvements": {
+        "strengths_to_keep": [
+          "string"
+        ],
+        "quick_wins": [
+          "string"
+        ],
+        "strategic_suggestions": [
+          "string"
+        ]
+      },
+      "revised_content_preview": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "total_suggestions": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "rewrites": [
+        {
+          "violation_id": "001",
+          "original_text": "Our supplements cure your joint pain fast.",
+          "issue": "Unsubstantiated medical claim ('cure').",
+          "recommended_rewrite": "Our supplements support healthy joints and help you feel your best, fast.",
+          "alternative_rewrites": [
+            "Our supplements are formulated to promote joint comfort and flexibility quickly.",
+            "Experience relief and support for your joints with our fast-acting supplements."
+          ],
+          "explanation": "The revised text removes the medical claim of 'cure,' replacing it with compliant, benefit-focused language that suggests support and relief without overpromising results.",
+          "preserves_intent": true,
+          "marketing_impact": "maintained"
+        }
+      ],
+      "general_recommendations": [
+        {
+          "category": "compliance",
+          "recommendation": "Avoid making unsubstantiated medical or cure claims.",
+          "examples": [
+            "Replace 'cure' with 'supports', 'promotes', or 'helps maintain.'",
+            "Avoid promising specific health outcomes unless substantiated."
+          ],
+          "priority": "high"
+        }
+      ],
+      "content_improvements": {
+        "strengths_to_keep": [
+          "Clear benefits stated",
+          "Quick results highlighted"
+        ],
+        "quick_wins": [
+          "Replace absolute claims with supportive language.",
+          "Use phrases like 'supports', 'helps', 'promotes' instead of 'cures' or 'guarantees'."
+        ],
+        "strategic_suggestions": [
+          "Incorporate testimonials or user experiences (with proper disclosures) to add credibility.",
+          "Highlight natural ingredients or unique benefits where appropriate."
+        ]
+      },
+      "revised_content_preview": "Our supplements support healthy joints and help you feel your best, fast."
+    },
+    "metadata": {
+      "agent_name": "Recommendation & Rewrite Agent",
+      "timestamp": "2024-06-06T16:30:00Z",
+      "total_suggestions": 1
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T22:39:30.056098",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "rewrites": [
+        {
+          "violation_id": "001",
+          "original_text": "Our supplements cure your joint pain fast.",
+          "issue": "Unsubstantiated medical claim ('cure').",
+          "recommended_rewrite": "Our supplements support healthy joints and help you feel your best, fast.",
+          "alternative_rewrites": [
+            "Our supplements are formulated to promote joint comfort and flexibility quickly.",
+            "Experience relief and support for your joints with our fast-acting supplements."
+          ],
+          "explanation": "The revised text removes the medical claim of 'cure,' replacing it with compliant, benefit-focused language that suggests support and relief without overpromising results.",
+          "preserves_intent": true,
+          "marketing_impact": "maintained"
+        }
+      ],
+      "general_recommendations": [
+        {
+          "category": "compliance",
+          "recommendation": "Avoid making unsubstantiated medical or cure claims.",
+          "examples": [
+            "Replace 'cure' with 'supports', 'promotes', or 'helps maintain.'",
+            "Avoid promising specific health outcomes unless substantiated."
+          ],
+          "priority": "high"
+        }
+      ],
+      "content_improvements": {
+        "strengths_to_keep": [
+          "Clear benefits stated",
+          "Quick results highlighted"
+        ],
+        "quick_wins": [
+          "Replace absolute claims with supportive language.",
+          "Use phrases like 'supports', 'helps', 'promotes' instead of 'cures' or 'guarantees'."
+        ],
+        "strategic_suggestions": [
+          "Incorporate testimonials or user experiences (with proper disclosures) to add credibility.",
+          "Highlight natural ingredients or unique benefits where appropriate."
+        ]
+      },
+      "revised_content_preview": "Our supplements support healthy joints and help you feel your best, fast."
+    },
+    "metadata": {
+      "agent_name": "Recommendation & Rewrite Agent",
+      "timestamp": "2024-06-06T16:30:00Z",
+      "total_suggestions": 1
+    }
+  }
+}

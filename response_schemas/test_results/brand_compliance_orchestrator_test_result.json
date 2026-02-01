@@ -1,0 +1,15 @@
+{
+  "agent_name": "Brand Compliance Orchestrator",
+  "agent_id": "697fd543066158e77fde8831",
+  "test_message": "Analyze this marketing content: 'Buy now! Limited time offer! Get 50% off today only!' for LinkedIn post with strict compliance.",
+  "expected_purpose": "manager",
+  "timestamp": "2026-02-01T22:37:41.761293",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "No brand standards or compliance documentation was provided. Please upload or specify the brand guideline documents you want to use for compliance analysis. This is required to proceed with a valid brand compliance workflow for your LinkedIn content."
+  },
+  "raw_response": "No brand standards or compliance documentation was provided. Please upload or specify the brand guideline documents you want to use for compliance analysis. This is required to proceed with a valid brand compliance workflow for your LinkedIn content."
+}

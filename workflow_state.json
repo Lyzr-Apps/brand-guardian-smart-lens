@@ -1,0 +1,60 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "manager": {
+      "agent_id": "697fd543066158e77fde8831",
+      "name": "Brand Compliance Orchestrator",
+      "status": "created",
+      "type": "manager"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "697fd480066158e77fde8822",
+        "name": "Brand Knowledge Extraction Agent",
+        "status": "created",
+        "type": "sub_agent",
+        "has_knowledge_base": true,
+        "rag_id": "697fd46f47177de38546dd6e"
+      },
+      {
+        "agent_id": "697fd499066158e77fde8826",
+        "name": "Brand Rule Normalization Agent",
+        "status": "created",
+        "type": "sub_agent"
+      },
+      {
+        "agent_id": "697fd4b4066158e77fde8827",
+        "name": "Content Context Analyzer Agent",
+        "status": "created",
+        "type": "sub_agent"
+      },
+      {
+        "agent_id": "697fd4d0d36f070193f6017a",
+        "name": "Brand Compliance Evaluation Agent",
+        "status": "created",
+        "type": "sub_agent"
+      },
+      {
+        "agent_id": "697fd4eb066158e77fde882c",
+        "name": "Recommendation & Rewrite Agent",
+        "status": "created",
+        "type": "sub_agent"
+      },
+      {
+        "agent_id": "697fd50f066158e77fde882d",
+        "name": "Compliance Report Assembly Agent",
+        "status": "created",
+        "type": "sub_agent"
+      }
+    ]
+  },
+  "response_schemas_saved": true,
+  "total_agents": 7,
+  "knowledge_bases": [
+    {
+      "rag_id": "697fd46f47177de38546dd6e",
+      "name": "Brand Documents Knowledge Base",
+      "collection_name": "branddocumentsknowledgebaseru1x"
+    }
+  ]
+}
